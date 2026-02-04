@@ -1,3 +1,5 @@
+Hi there
+
 <p align="center">
   Official $CMEM Links: 
   <a href="https://bags.fm/2TsmuYUrsctE57VLckZBYEEzdokUF8j8e1GavekWBAGS">Bags.fm</a> •
